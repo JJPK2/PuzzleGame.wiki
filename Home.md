@@ -1,1 +1,1 @@
-1. [Concept Document]() | Version 1
+1. [Concept Document](https://github.com/JJPK2/PuzzleGame/wiki/Concept-Document) | Version 1
